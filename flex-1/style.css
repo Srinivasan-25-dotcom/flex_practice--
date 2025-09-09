@@ -1,0 +1,27 @@
+.parent{
+    display:flex;
+    justify-content:space-between;
+    /* justify-content:space-between; */
+    /* justify-content:center; */
+    justify-content:space-around; 
+    align-items:safe;
+    flex-wrap:wrap;
+}
+/* Wrap and inherit,nowrap have same attributes */
+.parent > div{
+    height:200px;
+    background-color:green;
+    align-items:flex-start;
+    flex-grow:3;
+    align-self:center;
+}
+/* To change the properties of the child nodes */
+.parent > div:nth-child(1){
+    flex-shrink:1;
+}
+.parent > div:nth-child(2){
+    flex-shrink:2;
+}
+.parent > div:nth-child(3){
+    flex-shrink:3;
+}

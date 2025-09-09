@@ -1,0 +1,139 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+.header-wrapper{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap: initial;
+}
+.container{
+    width:80%;
+    margin:0px auto;
+}
+header{
+    background-color:blueviolet;
+    
+}
+/* To add text break */
+.text-break{
+    display:block;
+}
+@media screen and (max-width:700px){
+    .text-break{
+        display:inline;
+    }
+}
+/* To target a in nav */
+.header-wrapper nav a{
+    display:flex;
+    gap:10px;
+    color:#fffff;
+    margin:20px;
+}
+a{
+    text-decoration:none;
+} 
+body{
+    font-family: "Roboto", sans-serif;
+}
+.banner-wrapper{
+    display:flex;
+
+}
+nav{
+    color:white;
+    font-size:20px;
+    margin:20px;
+    font-style:bold;
+    
+}
+.banner-wrapper h1{
+    margin-bottom:10px;
+    font-size:35px;
+    font-weight:700px;
+}
+@media screen and(min-width:1400px){
+    .banner-wrapper h1{
+        font-size:45px;
+    }
+}
+.banner-wrapper p{
+    margin:30px 0px;
+    color:#505050;
+}
+.btn a:first-child{
+    background-color:#FFA92C;
+    padding:15px 30px;
+    color:#ffffff;
+    border-radius:20px;
+    font-weight:600;
+}
+.btn a:nth-child(2){
+    background-color:black;
+    padding:30px 15px;
+    color:black;
+    font-weight:600px;
+}
+.The-jobs{
+    padding:100px 0px;
+}
+.The-jobs > h2{
+    margin-bottom:30px;
+}
+.The-jobs-wrapper{
+    display:flex;
+    gap:20px;
+}
+/* Give 30px for job wrapper direct div */
+.The-jobs-wrapper > div{
+    padding:30px;
+    color:#ffff;
+}
+.The-jobs-wrapper > div:nth-child(1){
+    background-color:aqua;
+}
+.The-jobs-wrapper > div:nth-child(2){
+    background-color:purple;
+}
+.The-jobs-wrapper > div:nth-child(3){
+    background-color:olive;
+}
+.The-jobs-wrapper > div > p{
+    margin-bottom:17px;
+}
+.The-jobs-wrapper > div > div{
+    display:flex;
+    align-items:center;
+}
+.The-jobs-wrapper > div > div > a{
+    border:2px solid #ffffff;
+    padding:5px;
+    border-radius:15px;
+    background-color:transparent;
+    transition:all .30s;
+    
+}
+.The-jobs-wrapper > div > div > a:hover{
+    background-color:orange;
+    color:black;
+    
+}
+@media screen and(max-width:700px){
+    .header-wrapper{
+        flex-direction:column;
+        text-align:center;
+        gap:30px
+    }
+    .header-wrapper nav{
+        display:flex;
+        gap:30px;
+        justify-content:center;
+    }
+}
+@media screen and(max-width:750px){
+    .The-jobs-wrapper{
+        flex-wrap:initial;
+    }
+}

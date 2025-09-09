@@ -1,0 +1,29 @@
+.parent{
+    display:flex;
+    justify-content:space-between;
+}
+.parent > div{
+    width:200px;
+    height:200px;
+    background-color:blue;
+}
+@media only screen and (max-width: 1000px) {
+    .parent > div:nth-child(1) {
+    background-color:greenyellow;
+}
+}
+@media screen and (max-width: 1000px){
+    .parent > div:nth-child(3){
+        background-color:pink;
+    }
+}
+@media screen and (max-width:800px){
+    .parent > div:nth-child(2){
+        background-color:blanchedalmond;
+    }
+}
+@media screen and (min-width:1000px){
+    .parent > div:nth-child(1){
+        background-color:black;
+    }
+}
